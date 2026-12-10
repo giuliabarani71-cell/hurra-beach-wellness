@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Caribbean Beach Wellness Experience · Hurra Events</title>
-<meta name="description" content="Feel the energy. Live the Caribbean. Sunday 13 December, 9–11 AM at Punta Popi Beach, Las Terrenas: tropical welcome, full-body workout with live DJ set and professional photography. By Hurra Events.">
+<meta name="description" content="Feel the energy. Live the Caribbean. Sunday 13 December, 9:30–11:30 AM at Punta Popi Beach, Las Terrenas: tropical welcome, full-body workout with live DJ set and professional photography. By Hurra Events.">
 <meta property="og:title" content="Caribbean Beach Wellness Experience">
-<meta property="og:description" content="Sunday 13 December · 9–11 AM · Punta Popi Beach, Las Terrenas">
+<meta property="og:description" content="Sunday 13 December · 9:30–11:30 AM · Punta Popi Beach, Las Terrenas">
 <meta property="og:image" content="flyer.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -531,7 +531,7 @@ body.adm-open{overflow:hidden}
       </article>
 
       <article class="moment reveal">
-        <span class="time">10:30 – 11:30 AM</span>
+        <span class="time">10:00 – 11:00 AM</span>
         <div class="moment-card">
           <div>
             <h3 data-i18n="m2Title">Total Body <em>Experience</em></h3>
@@ -748,7 +748,7 @@ body.adm-open{overflow:hidden}
     philoEyebrow: "Nuestra filosofía", philoTitle: "Esto es Hurra",
     pWell: "Bienestar", pMusic: "Música", pNature: "Naturaleza", pConn: "Conexión",
     manifesto: "Una experiencia sostenible que celebra la belleza, los colores y la <em>energía vibrante</em> de la República Dominicana.",
-    bookEyebrow: "Domingo 13 de diciembre · 9 – 11 AM",
+    bookEyebrow: "Domingo 13 de diciembre · 9:30 – 11:30 AM",
     bookTitle: 'Reserva tu lugar <em class="gold-i">Vive el Caribe</em>',
     bookLede: "Los cupos son limitados para que la experiencia sea íntima y sostenible. Reserva en línea en un minuto y te guardamos tu lugar en la arena.",
     spots: "Cupos limitados",
@@ -765,7 +765,7 @@ body.adm-open{overflow:hidden}
     jsCheck: "Revisa los campos marcados.", jsSending: "Enviando…",
     jsError: "Algo salió mal. Inténtalo de nuevo o ", jsErrorWa: "reserva por WhatsApp",
     docTitle: "Caribbean Beach Wellness Experience · Hurra Events",
-    docDesc: "Siente la energía. Vive el Caribe. Domingo 13 de diciembre, 9–11 AM en la playa Punta Popi, Las Terrenas: bienvenida tropical, entrenamiento de cuerpo completo con DJ set en vivo y fotografía profesional. RD$2,000 por persona. Por Hurra Events."
+    docDesc: "Siente la energía. Vive el Caribe. Domingo 13 de diciembre, 9:30–11:30 AM en la playa Punta Popi, Las Terrenas: bienvenida tropical, entrenamiento de cuerpo completo con DJ set en vivo y fotografía profesional. RD$2,000 por persona. Por Hurra Events."
   };
   var EN = {
     jsNow: "We're on the beach right now!", jsAfter: "Thank you for living the Caribbean with us",
@@ -803,7 +803,7 @@ body.adm-open{overflow:hidden}
   addEventListener("pageshow", function(e){ if (e.persisted) toTop(); });
 
   /* WhatsApp: messaggio precompilato EN + ES */
-  var msg = "Hi! I'd like to book a spot for the Caribbean Beach Wellness Experience — Sunday 13 December, 9–11 AM at Punta Popi Beach.\n\n¡Hola! Me gustaría reservar un lugar para el Caribbean Beach Wellness Experience — domingo 13 de diciembre, 9–11 AM en Punta Popi Beach.";
+  var msg = "Hi! I'd like to book a spot for the Caribbean Beach Wellness Experience — Sunday 13 December, 9:30–11:30 AM at Punta Popi Beach.\n\n¡Hola! Me gustaría reservar un lugar para el Caribbean Beach Wellness Experience — domingo 13 de diciembre, 9:30–11:30 AM en Punta Popi Beach.";
   var wa = "https://wa.me/393319308529?text=" + encodeURIComponent(msg);
   document.querySelectorAll("[data-wa]").forEach(function(a){ a.href = wa; a.target = "_blank"; a.rel = "noopener"; });
 
@@ -878,7 +878,7 @@ body.adm-open{overflow:hidden}
   }
 
   /* countdown: 13 dicembre 2026, 9:30 a Las Terrenas (UTC-4) */
-  var start = Date.parse("2026-12-05T09:00:00-04:00"), end = Date.parse("2026-12-05T11:00:00-04:00");
+  var start = Date.parse("2026-12-13T09:30:00-04:00"), end = Date.parse("2026-12-13T11:30:00-04:00");
   var cells = {}, last = {}, started = null;
   document.addEventListener("langchange", function(){ if (started) document.getElementById("count-title").textContent = t(started); });
   document.querySelectorAll("[data-u]").forEach(function(b){ cells[b.dataset.u] = b; });
@@ -1051,8 +1051,8 @@ body.adm-open{overflow:hidden}
     e.preventDefault();
     var ics = [
       "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Hurra Events//Beach Wellness//EN","BEGIN:VEVENT",
-      "UID:caribbean-beach-wellness-20261205@hurra-events","DTSTAMP:20261124T120000Z",
-      "DTSTART:20261205T130000Z","DTEND:20261205T150000Z",
+      "UID:caribbean-beach-wellness-20261213@hurra-events","DTSTAMP:20261210T120000Z",
+      "DTSTART:20261213T133000Z","DTEND:20261213T153000Z",
       "SUMMARY:Caribbean Beach Wellness Experience",
       "LOCATION:Punta Popi Beach\\, Las Terrenas\\, Dominican Republic",
       "DESCRIPTION:Welcome & Connect · Total Body Experience with live DJ set · Capture the Moment. Hurra Events.",
